@@ -13,8 +13,22 @@
   <img src="https://img.shields.io/badge/Curated%20Fonts-3%2C471%20Faces-2ea44f" alt="Fonts Count" />
   <img src="https://img.shields.io/badge/Build%20Toolchain-Inno%20Setup%207.1.1-orange" alt="Inno Setup" />
   <img src="https://img.shields.io/badge/Pipeline-Python%203.14-3776AB?logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Compression-Solid%20LZMA2%20Ultra64-informational" alt="Compression" />
   <img src="https://img.shields.io/badge/Zero--Reboot-WM__FONTCHANGE%20Timeout-brightgreen" alt="Zero-Reboot" />
   <img src="https://img.shields.io/badge/Integrity-SHA--256%20Verified-blueviolet" alt="SHA-256" />
+</p>
+
+---
+
+## 📸 Interface Preview / لقطات واجهة البرنامج
+
+<p align="center">
+  <img src="Docs/Screenshots/01_Welcome_Page.jpg" width="48%" alt="Welcome Page" />
+  <img src="Docs/Screenshots/02_Environment_PreScan.png" width="48%" alt="Pre-Scan Analysis" />
+</p>
+<p align="center">
+  <img src="Docs/Screenshots/03_Installing_Progress.png" width="48%" alt="Dynamic Installation Progress" />
+  <img src="Docs/Screenshots/04_Restoration_Summary.jpg" width="48%" alt="Restoration Summary" />
 </p>
 
 ---
@@ -58,6 +72,7 @@ E:\PortableApps\insight software\تبيت خطوط انسايت\
 ├── Data\                   # Reference datasets & baseline definitions
 │   └── WindowsStockFonts.json # Official Windows 10/11 system fonts baseline
 ├── Docs\                   # In-depth architectural & technical documentation
+│   └── Screenshots\        # High-resolution UI walkthrough screenshots
 ├── Fonts\                  # Master Font Library (Read-only source of truth)
 │   ├── OTF Files\          # Curated OpenType fonts
 │   └── TTF Files\          # Curated TrueType fonts

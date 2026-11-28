@@ -20,6 +20,6 @@ ANALYTICAL BREAKDOWN (OVERLAPPING),Windows Optional FOD Matches (Kept),18,Matche
 ANALYTICAL BREAKDOWN (OVERLAPPING),Microsoft Application Fonts (Kept),127,Microsoft-authored fonts not in core OS
 ANALYTICAL BREAKDOWN (OVERLAPPING),Third-Party Fonts (Kept),3394,Designer / Google / Custom fonts
 ANALYTICAL BREAKDOWN (OVERLAPPING),Exact Duplicate Pairings,0,Total duplicate copies detected by SHA-256
-ANALYTICAL BREAKDOWN (OVERLAPPING),Installed on Current Machine,3657,Matches fonts installed on this computer
+ANALYTICAL BREAKDOWN (OVERLAPPING),Installed on Current Machine,3666,Matches fonts installed on this computer
 RECONCILIATION VERIFICATION,Sum of Mutually Exclusive Decisions,3684,Must EXACTLY equal Total Physical Files in Fonts/
 RECONCILIATION VERIFICATION,Mathematical Discrepancy,0,ZERO discrepancy confirms 100% reconciliation
