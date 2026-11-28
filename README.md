@@ -5,7 +5,16 @@
 <h1 align="center">INSIGHT Font Suite</h1>
 
 <p align="center">
-  <strong>The Enterprise-Grade Font Restoration, Typography Management & Packaging Utility for Windows</strong>
+  <strong>The Ultimate 1-Click Font Restoration & Typography Management Suite for Windows 10 & 11</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/alarifi/insight-font-suite/releases/download/v2.0.0/Insight_Font_Suite.exe">
+    <img src="https://img.shields.io/badge/Download-Insight__Font__Suite.exe%20(93.5%20MB)-success?style=for-the-badge&logo=windows&logoColor=white" alt="Download EXE" />
+  </a>
+  <a href="https://github.com/alarifi/insight-font-suite/stargazers">
+    <img src="https://img.shields.io/badge/%E2%AD%90%20Rate%20Us-5%20Stars%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85-yellow?style=for-the-badge" alt="Rate 5 Stars" />
+  </a>
 </p>
 
 <p align="center">
@@ -18,6 +27,32 @@
   <img src="https://img.shields.io/badge/Zero--Reboot-WM__FONTCHANGE%20Timeout-brightgreen" alt="Zero-Reboot" />
   <img src="https://img.shields.io/badge/Integrity-SHA--256%20Verified-blueviolet" alt="SHA-256" />
 </p>
+
+---
+
+## 🌟 About INSIGHT Font Suite / عن البرنامج ولماذا تحتاجه؟
+
+<p align="center">
+  <img src="Assets/Current/Insight Font Suite Box.png" width="280" alt="INSIGHT Font Suite Box Artwork" />
+</p>
+
+### 💡 Why INSIGHT Font Suite? / لماذا تم تصميم هذا البرنامج؟
+Ever reinstalled Windows or bought a new PC only to find that all your Photoshop, Word, Premiere, and design projects have **missing font errors**? Manually hunting down, downloading, and installing thousands of fonts is tedious, slow, and often breaks system files with conflicts.
+
+**INSIGHT Font Suite** solves this forever. In just **one single click**, it intelligently inspects your Windows environment, skips fonts already installed, protects core Windows system typography, and restores a massive curated library of **2,316 premium fonts** directly into Windows in under 60 seconds — **with ZERO system reboots required!**
+
+هل قمت يوماً بفرمتة جهازك أو شراء كمبيوتر جديد وتفاجأت باختفاء خطوطك المفضلة وتعطل تصاميمك في الفوتوشوب وأوفيس؟  
+حزمة **INSIGHT Font Suite** صُممت خصيصاً لتنهي هذا العناء للأبد! بنقرة واحدة وفي أقل من دقيقة، يقوم البرنامج بفحص جهازك بذكاء، وحماية خطوط الويندوز الأصلية، وتثبيت **2,316 خطاً احترافياً** منتقى بعناية (عربي وإنجليزي وخطوط كلاسيكية وزخرفية) وتفعيلها فوراً دون الحاجة لإعادة تشغيل الكمبيوتر.
+
+---
+
+## ⭐⭐⭐⭐⭐ Rate Us 5 Stars / ادعمنا بتقييم 5 نجوم!
+
+If **INSIGHT Font Suite** saved your time, restored your creative workflow, or made your typography setup effortless, please support the project by giving us a **5-Star Rating (Star ⭐)** right here on GitHub!
+
+> ### 🌟 **هل أعجبك البرنامج وسهّل عملك؟**
+> **فضلاً وليس أمراً:** ادعمنا بالضغط على زر **Star (⭐)** في أعلى يمين صفحة المستودع لدعم استمرار التحديثات ووصول البرنامج لجميع المصممين والمطورين!  
+> ⭐⭐⭐⭐⭐ **تقييمك بخمس نجوم يعني لنا الكثير ويدفعنا لتقديم المزيد دائماً!**
 
 ---
 
@@ -34,14 +69,6 @@
 
 ---
 
-## 📖 About / نبذة عن البرنامج
-
-**INSIGHT Font Suite** is a hardened, production-grade typography deployment and restoration suite designed for Windows 10 and Windows 11. It automates the safe backup, forensic validation, deduplication, conflict reconciliation, and one-click restoration of extensive font collections following clean OS installations, workstation re-imaging, migration to new hardware, or major Windows upgrades.
-
-حزمة **INSIGHT Font Suite** هي الحل الشامل والموثوق لاستعادة وإدارة وتثبيت مكتبة الخطوط الاحترافية (عربية وإنجليزية) على بيئة Windows بنقرة واحدة، مع مراعاة أعلى معايير الأمان البرمجي وتفادي أي تضارب مع ملفات النظام الأساسية وبدون الحاجة لإعادة تشغيل الجهاز.
-
----
-
 ## ✨ Key Features / المميزات الرئيسية
 
 * **Curated & Hardened Payload:** Bundles **2,316 verified fonts** (Arabic calligraphy, modern sans, serif, display, programming fonts, excluding pre-installed OS/Office stock fonts and duplicate formats).
@@ -50,6 +77,7 @@
 * **Intelligent Canonical Renaming:** Transparently extracts embedded TrueType/OpenType metadata (`name` table) to rename obscure cache-busted web hashes (e.g. KaTeX, SF Pro) and MS-DOS 8.3 legacy names to their official, readable typographic names.
 * **Windows Core OS Protection:** Recognizes and protects 125 core Windows operating system font families from payload collision or unintended shadowing.
 * **Zero-Reboot Dynamic Registration:** Restores and registers fonts immediately into the Windows GDI and DirectWrite subsystem using bounded `SendMessageTimeoutW(HWND_BROADCAST, WM_FONTCHANGE, ...)` to prevent OS broadcast deadlocks.
+* **Ultra-Compact Single Installer:** Highly compressed down to **93.57 MB** (Solid LZMA2 Ultra64) for lightning-fast downloads and portable USB usage.
 * **Forensic Metadata Reconciliation:** Fully audited font structures (OS/2 tables, post tables, Cmap platforms, and full font family variations).
 * **High-Res Modern UI:** Custom high-DPI installer interface featuring Fluent Design elements and high-definition imagery.
 
@@ -68,6 +96,7 @@ E:\PortableApps\insight software\تبيت خطوط انسايت\
 │   ├── Current\            # Active high-res icons and wizard artwork
 │   │   ├── insight_app_256.ico              # Multi-res Windows application icon
 │   │   ├── insight_app_512.png              # 512x512 Transparent Master PNG
+│   │   ├── Insight Font Suite Box.png       # 3D Product Box Artwork
 │   │   ├── insight_side_164x314.bmp         # Inno Setup wizard banner
 │   │   └── insight_header_full_150x57.bmp   # Inno Setup wizard header
 │   └── Calligraphy_Images\ # High-resolution historical calligraphy references
@@ -83,7 +112,7 @@ E:\PortableApps\insight software\تبيت خطوط انسايت\
 │   ├── OTF Files\          # Curated OpenType fonts
 │   └── TTF Files\          # Curated TrueType fonts
 ├── Output\                 # Final production deliverable
-│   ├── Insight_Font_Suite.exe        # Standalone self-extracting installer
+│   ├── Insight_Font_Suite.exe        # Standalone self-extracting installer (93.57 MB)
 │   └── Insight_Font_Suite.exe.sha256 # Cryptographic verification hash
 ├── Reports\                # Audit logs, reconciliation matrices, and metrics
 ├── Tools\                  # Autonomous Python pipeline scripts
@@ -140,7 +169,8 @@ The build pipeline is completely autonomous. Adding new fonts requires **no manu
 
 Every production build generates a cryptographic checksum matching the output executable:
 
-* **Installer:** `Output\Insight_Font_Suite.exe`
+* **Installer:** `Output\Insight_Font_Suite.exe` (93.57 MB)
+* **Direct Download:** [Insight_Font_Suite.exe](https://github.com/alarifi/insight-font-suite/releases/download/v2.0.0/Insight_Font_Suite.exe)
 * **Algorithm:** `SHA-256`
 * **Verification Command:**
   ```powershell
