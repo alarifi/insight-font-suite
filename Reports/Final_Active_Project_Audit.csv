@@ -1,0 +1,12 @@
+Path,Type,SizeBytes,Purpose,ActiveRequired,Status,Notes
+Assets,Directory,284012,Application icons and wizard bitmap headers,YES,Active,Contains Assets/Current with branding files
+Build,Directory,460864092,"Staging directory for font payloads, manifest, and compiler script",YES,Active,"Contains FontPayload, font-manifest.json, and Installer script"
+Build_Font_Installer.cmd,File,130,One-click root build launcher batch file,YES,Active,Standard shell entry point
+Build_Font_Installer.ps1,File,3749,PowerShell autonomous build pipeline engine,YES,Active,Master build pipeline script
+Data,Directory,400945,Reference datasets for Windows 10/11 Core & FOD baseline,YES,Active,Contains authoritative WindowsStockFonts.json
+Docs,Directory,38700,Technical architecture specifications and release audits,YES,Active,Authoritative technical documentation
+Fonts,Directory,567527317,Master font library (source of truth),YES,Active,Master collection untouched and intact
+Output,Directory,159684810,Release deliverables and SHA-256 release checksums,YES,Active,Contains Insight_Font_Installer.exe & .sha256
+README.md,File,3794,Production operator guide and future font ingestion workflow,YES,Active,Authoritative user and developer handbook
+Reports,Directory,19304593,"Forensic inventories, reconciliation matrices, and audits",YES,Active,Production forensic audit trails and reports
+Tools,Directory,113870,"Autonomous build, forensic analyzer, and installer generator scripts",YES,Active,Promoted production toolchain scripts

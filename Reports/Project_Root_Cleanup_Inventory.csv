@@ -1,0 +1,25 @@
+﻿Name,Type,Size,Purpose,CurrentStatus,KeepInRoot,ArchiveDestination,Reason
+Archive,Directory,0,Active archive root for retired files,Active,YES,,Required root directory
+Build,Directory,0,Active build staging & generated scripts,Active,YES,,Required root directory
+Build_Font_Installer.cmd,File,130,One-click root build launcher batch file,Active,YES,,Standard entry point for future builds
+Build_Font_Installer.ps1,File,4197,Automated autonomous PowerShell build pipeline,Active,YES,,Primary autonomous build engine
+Clean_Pending_Operations.cmd,File,374,Helper script for cleaning PendingFileRenameOperations,Transitional,NO,Archive/Debug_And_Test/,Diagnostic helper script; not needed in clean root
+Data,Directory,0,Static reference data (Windows stock baselines),Active,YES,,Required root directory
+Docs,Directory,0,Technical specifications and audit records,Active,YES,,Required root directory
+Fonts,Directory,0,Master font library (source),Active,YES,,Master font collection - source of truth
+Insight_Font_Installer.exe,File,269729921,Legacy NSIS installer binary (pre-forensic overhaul),Obsolete,NO,Archive/Legacy_Installers/,Replaced by Inno Setup single-exe build in Output/
+Insight_Font_Installer.iss,File,1427805,Redundant root copy of Inno Setup script,Obsolete,NO,Archive/Legacy_Project_Files/,Active script resides in Build/Installer/
+Insight_Font_Installer_  hamoud - Final.nsi,File,4829,Legacy NSIS customized installer script,Obsolete,NO,Archive/Legacy_NSIS/,Superseded by Inno Setup 7 architecture
+New Text Document.nsi,File,5629,Temporary NSIS scratch script,Obsolete,NO,Archive/Legacy_NSIS/,Superseded by Inno Setup 7 architecture
+New Text Document.nsi-BeforeUpdateToNSIS3.nsi,File,2904,Backup of temporary NSIS scratch script,Obsolete,NO,Archive/Legacy_NSIS/,Superseded by Inno Setup 7 architecture
+Output,Directory,0,Release deliverables and SHA-256 signatures,Active,YES,,Required root directory
+Reports,Directory,0,"Audit reports, manifests, forensic CSVs",Active,YES,,Required root directory
+font.nsi,File,4746,Original legacy NSIS installation script,Obsolete,NO,Archive/Legacy_NSIS/,Superseded by Inno Setup 7 architecture
+font.nsi-BeforeUpdateToNSIS3.nsi,File,4647,Backup NSIS script before NSIS 3 migration,Obsolete,NO,Archive/Legacy_NSIS/,Legacy NSIS backup; preserved for forensic history
+insight_app_256.ico,File,103652,Official INSIGHT application icon,Active,NO,Assets/Current/,Relocated to dedicated Assets/Current/ directory
+insight_header_full_150x57.bmp,File,25818,Wizard top header banner bitmap,Active,NO,Assets/Current/,Relocated to dedicated Assets/Current/ directory
+insight_side_164x314.bmp,File,154542,Wizard left sidebar banner bitmap,Active,NO,Assets/Current/,Relocated to dedicated Assets/Current/ directory
+nsis pth.txt,File,59,Plaintext note with legacy NSIS compiler path,Obsolete,NO,Archive/Old_Documentation/,Informational note; preserved in archive
+read me hamoud.txt,File,135,Plaintext developer note from earlier workflow,Obsolete,NO,Archive/Old_Documentation/,Informational note; preserved in archive
+scratch,Directory,0,Transitional debug/test scripts and temporary preview binaries,Obsolete,NO,Archive/Debug_And_Test/scratch/,Development scratch space; active scripts moved to Tools/
+تبيت خطوط انسايت.zip,File,149953,Legacy root backup zip archive,Obsolete,NO,Archive/Old_Zips/,Historical backup archive; preserved in archive

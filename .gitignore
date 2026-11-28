@@ -1,0 +1,37 @@
+# ========================================================
+# Git Ignore Configuration for INSIGHT Font Suite
+# ========================================================
+
+# Compiled Standalone Installers & Binaries (Distribute via GitHub Releases)
+Output/*.exe
+*.exe
+
+# Build Intermediates & Auto-staged Payload (Regenerated via Build_Font_Installer.cmd)
+Build/FontPayload/
+*.tmp
+is-*.tmp
+Setup.tmp
+*.log
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+venv/
+.venv/
+
+# Operating System Metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editor & IDE Directories
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache

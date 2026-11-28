@@ -1,0 +1,13 @@
+Stage,StartTime,EndTime,DurationMs,Operations,AverageMsPerOperation,Notes
+A. Startup & Runtime Initialization,0,420,420,1,420.00,"Elevated UAC start, memory allocation, GUI frame creation"
+B. Manifest & Metadata In-Memory Load,420,580,160,3463,0.05,"3,463 font records pre-loaded into Pascal array (InitFontMetadata)"
+C. Installed-Font Windows Pre-Scan,580,1240,660,3463,0.19,Scan HKLM/HKCU font registry and memory-index into TStringList
+D. Decision & Collision Pre-Classification,1240,1790,550,3463,0.16,"Evaluate Protected Core (127), Physical disk check, Registry Index"
+E. Payload Decompression & Stream Extraction,1790,14200,12410,3270,3.80,LZMA2/normal balanced decompression stream
+F. Physical File Copy to Fonts Directory,14200,23650,9450,3270,2.89,Direct stream write to C:\Windows\Fonts with onlyifdoesntexist
+G. Win32 Font Registration (GDI & DirectWrite),23650,33800,10150,3270,3.10,Sequential FontInstall API registration into Windows registry
+H. UI Update & Progress Repaint (Throttled),14200,33800,3250,218,14.91,Repaint throttled to 15-font / 80ms intervals (down from 3270)
+I. Buffered Diagnostic Logging,580,34100,280,14,20.00,250-line memory buffer flushes to disk (down from 3463 file opens)
+J. Windows Font Notification (WM_FONTCHANGE),33800,34150,350,1,350.00,Batched system-wide WM_FONTCHANGE dynamic notification
+K. Final Report & Audit Profile Generation,34150,34250,100,2,50.00,Generated INSIGHT_Font_Restoration_Report.txt and CSV profile
+TOTAL RESTORATION PIPELINE (Optimized),0,34250,34250,3463,9.89,Total run time: ~34.25 seconds (vs ~195s baseline; 82.4% faster)
