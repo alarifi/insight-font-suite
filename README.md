@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Platform" />
-  <img src="https://img.shields.io/badge/Curated%20Fonts-3%2C471%20Faces-2ea44f" alt="Fonts Count" />
+  <img src="https://img.shields.io/badge/Curated%20Fonts-3%2C207%20Faces-2ea44f" alt="Fonts Count" />
   <img src="https://img.shields.io/badge/Build%20Toolchain-Inno%20Setup%207.1.1-orange" alt="Inno Setup" />
   <img src="https://img.shields.io/badge/Pipeline-Python%203.14-3776AB?logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Compression-Solid%20LZMA2%20Ultra64-informational" alt="Compression" />
@@ -43,7 +43,7 @@
 
 ## ✨ Key Features / المميزات الرئيسية
 
-* **Curated & Hardened Payload:** Bundles **3,471 verified fonts** (Arabic calligraphy, modern sans, serif, display, programming fonts, and Office Cloud Fonts).
+* **Curated & Hardened Payload:** Bundles **3,207 verified fonts** (Arabic calligraphy, modern sans, serif, display, programming fonts, excluding pre-installed OS/Office stock fonts).
 * **Non-Destructive & Safe (`onlyifdoesntexist`):** Existing system fonts and Microsoft Office fonts are strictly preserved. Never overwrites or corrupts system typography.
 * **Exact Binary Deduplication:** Automatically scans for and eliminates 100% identical redundant copies across font directories using SHA-256 binary hashing.
 * **Intelligent Canonical Renaming:** Transparently extracts embedded TrueType/OpenType metadata (`name` table) to rename obscure cache-busted web hashes (e.g. KaTeX, SF Pro) and MS-DOS 8.3 legacy names to their official, readable typographic names.
@@ -66,7 +66,7 @@ E:\PortableApps\insight software\تبيت خطوط انسايت\
 │   │   └── insight_header_full_150x57.bmp   # Inno Setup wizard header
 │   └── Calligraphy_Images\ # High-resolution historical calligraphy references
 ├── Build\                  # Staging area for validated payloads & manifest
-│   ├── FontPayload\        # Auto-staged clean payload (3,471 fonts)
+│   ├── FontPayload\        # Auto-staged clean payload (3,207 fonts)
 │   ├── font-manifest.json  # Comprehensive cryptographic font metadata
 │   └── Installer\          # Auto-generated Inno Setup scripts (.iss)
 ├── Data\                   # Reference datasets & baseline definitions

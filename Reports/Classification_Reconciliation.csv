@@ -1,25 +1,25 @@
 MetricCategory,Item,Count,Notes
-PHYSICAL FILES,Total Physical Files in Fonts/,3684,Complete recursive directory scan
-PHYSICAL FILES,TTF Files (.ttf),2321,TrueType outline candidates
-PHYSICAL FILES,OTF Files (.otf),1351,OpenType CFF outline candidates
+PHYSICAL FILES,Total Physical Files in Fonts/,3258,Complete recursive directory scan
+PHYSICAL FILES,TTF Files (.ttf),1901,TrueType outline candidates
+PHYSICAL FILES,OTF Files (.otf),1346,OpenType CFF outline candidates
 PHYSICAL FILES,FON Files (.fon),9,Legacy bitmap font files
 PHYSICAL FILES,"Non-Font Files (.tif, .bmp, .ini, .ico, .txt)",2,Foreign non-font files
-PARSING STATUS,Successfully Parsed Modern Fonts,3673,Valid SFNT header and Name table
+PARSING STATUS,Successfully Parsed Modern Fonts,3247,Valid SFNT header and Name table
 PARSING STATUS,Corrupt or Unreadable Fonts,0,Corrupt SFNT header or empty names
 PARSING STATUS,Legacy Bitmap Fonts,9,Valid 16-bit NE font resource files
 PARSING STATUS,Non-Font Files,2,Images and shell configuration files
-MUTUALLY EXCLUSIVE DECISIONS,1. Approved for Final Payload (INCLUDE_PAYLOAD),3471,Unique validated fonts to restore
-MUTUALLY EXCLUSIVE DECISIONS,2. Windows Core Exclusions (EXCLUDE_WINDOWS_CORE),125,Authoritative standard Windows core fonts
+MUTUALLY EXCLUSIVE DECISIONS,1. Approved for Final Payload (INCLUDE_PAYLOAD),3207,Unique validated fonts to restore
+MUTUALLY EXCLUSIVE DECISIONS,2. Windows Core Exclusions (EXCLUDE_WINDOWS_CORE),5,Authoritative standard Windows core fonts
 MUTUALLY EXCLUSIVE DECISIONS,3. Exact Binary Duplicates (ARCHIVE_EXACT_DUPLICATE),0,Identical SHA-256 beyond canonical copy
-MUTUALLY EXCLUSIVE DECISIONS,4. Superseded Older Versions (ARCHIVE_OLDER_VERSION),77,Superseded by higher version number
+MUTUALLY EXCLUSIVE DECISIONS,4. Superseded Older Versions (ARCHIVE_OLDER_VERSION),35,Superseded by higher version number
 MUTUALLY EXCLUSIVE DECISIONS,5. Legacy Bitmap Fonts (ARCHIVE_LEGACY_FON),9,Legacy .FON to archive safely
 MUTUALLY EXCLUSIVE DECISIONS,6. Corrupt / Quarantined (QUARANTINE_CORRUPT),0,Unreadable fonts to quarantine
 MUTUALLY EXCLUSIVE DECISIONS,7. Non-Font Files (NO_ACTION_NON_FONT),2,Non-font files to archive or leave untouched
-ANALYTICAL BREAKDOWN (OVERLAPPING),Windows Core Matches (Total),134,Matches Microsoft Windows Core list
-ANALYTICAL BREAKDOWN (OVERLAPPING),Windows Optional FOD Matches (Kept),18,Matches Microsoft FOD supplemental lists
-ANALYTICAL BREAKDOWN (OVERLAPPING),Microsoft Application Fonts (Kept),127,Microsoft-authored fonts not in core OS
-ANALYTICAL BREAKDOWN (OVERLAPPING),Third-Party Fonts (Kept),3394,Designer / Google / Custom fonts
+ANALYTICAL BREAKDOWN (OVERLAPPING),Windows Core Matches (Total),5,Matches Microsoft Windows Core list
+ANALYTICAL BREAKDOWN (OVERLAPPING),Windows Optional FOD Matches (Kept),2,Matches Microsoft FOD supplemental lists
+ANALYTICAL BREAKDOWN (OVERLAPPING),Microsoft Application Fonts (Kept),89,Microsoft-authored fonts not in core OS
+ANALYTICAL BREAKDOWN (OVERLAPPING),Third-Party Fonts (Kept),3151,Designer / Google / Custom fonts
 ANALYTICAL BREAKDOWN (OVERLAPPING),Exact Duplicate Pairings,0,Total duplicate copies detected by SHA-256
-ANALYTICAL BREAKDOWN (OVERLAPPING),Installed on Current Machine,3666,Matches fonts installed on this computer
-RECONCILIATION VERIFICATION,Sum of Mutually Exclusive Decisions,3684,Must EXACTLY equal Total Physical Files in Fonts/
+ANALYTICAL BREAKDOWN (OVERLAPPING),Installed on Current Machine,3243,Matches fonts installed on this computer
+RECONCILIATION VERIFICATION,Sum of Mutually Exclusive Decisions,3258,Must EXACTLY equal Total Physical Files in Fonts/
 RECONCILIATION VERIFICATION,Mathematical Discrepancy,0,ZERO discrepancy confirms 100% reconciliation
