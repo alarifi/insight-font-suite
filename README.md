@@ -10,7 +10,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Platform" />
-  <img src="https://img.shields.io/badge/Curated%20Fonts-3%2C207%20Faces-2ea44f" alt="Fonts Count" />
+  <img src="https://img.shields.io/badge/Curated%20Fonts-2%2C316%20Faces-2ea44f" alt="Fonts Count" />
+  <img src="https://img.shields.io/badge/Installer%20Size-93.57%20MB-blue" alt="Installer Size" />
   <img src="https://img.shields.io/badge/Build%20Toolchain-Inno%20Setup%207.1.1-orange" alt="Inno Setup" />
   <img src="https://img.shields.io/badge/Pipeline-Python%203.14-3776AB?logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Compression-Solid%20LZMA2%20Ultra64-informational" alt="Compression" />
@@ -43,7 +44,7 @@
 
 ## ✨ Key Features / المميزات الرئيسية
 
-* **Curated & Hardened Payload:** Bundles **3,207 verified fonts** (Arabic calligraphy, modern sans, serif, display, programming fonts, excluding pre-installed OS/Office stock fonts).
+* **Curated & Hardened Payload:** Bundles **2,316 verified fonts** (Arabic calligraphy, modern sans, serif, display, programming fonts, excluding pre-installed OS/Office stock fonts and duplicate formats).
 * **Non-Destructive & Safe (`onlyifdoesntexist`):** Existing system fonts and Microsoft Office fonts are strictly preserved. Never overwrites or corrupts system typography.
 * **Exact Binary Deduplication:** Automatically scans for and eliminates 100% identical redundant copies across font directories using SHA-256 binary hashing.
 * **Intelligent Canonical Renaming:** Transparently extracts embedded TrueType/OpenType metadata (`name` table) to rename obscure cache-busted web hashes (e.g. KaTeX, SF Pro) and MS-DOS 8.3 legacy names to their official, readable typographic names.
@@ -58,6 +59,11 @@
 
 ```text
 E:\PortableApps\insight software\تبيت خطوط انسايت\
+├── Archive\                # Safely isolated non-payload fonts and redundant formats
+│   ├── Windows_and_Office_Stock_Fonts\ # 426 pre-installed OS/Office fonts
+│   ├── Duplicate_OTF_Format\           # 873 duplicate OTF copies (TTF kept)
+│   ├── WhatsApp_Emoji\                 # 5 color emoji font assets
+│   └── Windows_Boot_Fonts\             # 13 internal boot fonts
 ├── Assets\                 # Branding assets
 │   ├── Current\            # Active high-res icons and wizard artwork
 │   │   ├── insight_app_256.ico              # Multi-res Windows application icon
@@ -66,7 +72,7 @@ E:\PortableApps\insight software\تبيت خطوط انسايت\
 │   │   └── insight_header_full_150x57.bmp   # Inno Setup wizard header
 │   └── Calligraphy_Images\ # High-resolution historical calligraphy references
 ├── Build\                  # Staging area for validated payloads & manifest
-│   ├── FontPayload\        # Auto-staged clean payload (3,207 fonts)
+│   ├── FontPayload\        # Auto-staged clean payload (2,316 fonts)
 │   ├── font-manifest.json  # Comprehensive cryptographic font metadata
 │   └── Installer\          # Auto-generated Inno Setup scripts (.iss)
 ├── Data\                   # Reference datasets & baseline definitions
