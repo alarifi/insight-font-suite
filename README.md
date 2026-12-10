@@ -4,13 +4,13 @@ Free font management for Windows. The legacy v2.0.0 installer is unavailable whi
 
 ## Available now: separate licensed font pack
 
-[Download INSIGHT Open Fonts 0.1.0](https://github.com/InsightSoftwareHub/insight-windows-releases/releases/tag/insight-open-fonts-v0.1.0).
+[Download INSIGHT Open Fonts 0.1.1](https://github.com/InsightSoftwareHub/insight-windows-releases/releases/tag/insight-open-fonts-v0.1.1).
 
-This free prerelease asset pack contains eight unmodified fonts from three families: Amiri (four), IBM Plex Sans (three), and Source Code Pro (one). It includes full SIL OFL 1.1 license texts, original copyright notices, a per-file manifest and checksums.
+This free prerelease asset pack contains 12 unmodified fonts from six families: Amiri (four), IBM Plex Sans (three), Source Code Pro (one), Courgette (one), Fira Sans (two), and Kaushan Script (one). It includes full SIL OFL 1.1 license texts, original copyright notices, a per-file manifest and checksums.
 
-ZIP SHA-256: `5067D65FED3BD076FDB305DEB64A6A95515209241855BB962C1AAAB588679A98`.
+ZIP SHA-256: `AC6F2323773A90E3348FC91AC029048BF94B0B070A37958B4892E789BD84314D`.
 
-Only the listed eight fonts are cleared for this pack. Other fonts are excluded and preserved locally. Historical font counts or license metadata do not establish clearance for the whole collection. Follow each included license; the fonts must not be sold by themselves.
+Only the listed 12 fonts are cleared for this pack. Other fonts are excluded and preserved locally. Historical font counts or license metadata do not establish clearance for the whole collection. Follow each included license; the fonts must not be sold by themselves.
 
 ## Core application status
 
